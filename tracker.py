@@ -322,22 +322,64 @@ def format_price(value):
     return f"{value:,.2f}".replace(",", " ").replace(".", ",") + " zł"
 
 
+def _valid_url(url):
+    return isinstance(url, str) and re.match(r"^https?://[^\s]+$", url) is not None
+
+
+def _sanitize_embed(embed):
+    """Przytnij pola do limitów Discorda i usuń nieprawidłowe adresy URL
+    (Discord odrzuca cały payload błędem 400 przy jednym złym polu)."""
+    embed = dict(embed)
+    embed["title"] = (embed.get("title") or "")[:256]
+    embed["description"] = (embed.get("description") or "")[:4096]
+    if not _valid_url(embed.get("url")):
+        embed.pop("url", None)
+    thumb = (embed.get("thumbnail") or {}).get("url")
+    if not _valid_url(thumb):
+        embed.pop("thumbnail", None)
+    footer = embed.get("footer") or {}
+    if footer.get("text"):
+        embed["footer"] = {"text": footer["text"][:2048]}
+    return embed
+
+
+def _post_webhook(webhook, payload):
+    req = urllib.request.Request(
+        webhook,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json", **UA},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.status in (200, 204), ""
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", "ignore")[:500]
+        return False, f"HTTP {exc.code}: {body}"
+    except Exception as exc:
+        return False, str(exc)
+
+
 def send_discord(webhook, embeds, dry_run):
     # Discord przyjmuje maks. 10 embedów w jednej wiadomości
+    embeds = [_sanitize_embed(e) for e in embeds]
     for start in range(0, len(embeds), 10):
-        payload = {"embeds": embeds[start : start + 10]}
+        chunk = embeds[start : start + 10]
+        payload = {"embeds": chunk, "allowed_mentions": {"parse": []}}
         if dry_run or not webhook:
             print(json.dumps(payload, ensure_ascii=False, indent=2))
             continue
-        req = urllib.request.Request(
-            webhook,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json", **UA},
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            if resp.status not in (200, 204):
-                print(f"Discord webhook: nieoczekiwany status {resp.status}", file=sys.stderr)
+        ok, err = _post_webhook(webhook, payload)
+        if ok:
+            continue
+        print(f"Discord webhook odrzucił embedy: {err}", file=sys.stderr)
+        # Awaryjnie wyślij te same alerty jako zwykły tekst
+        lines = []
+        for e in chunk:
+            lines.append(f"{e['title']}\n{e['description']}\n{e.get('url', '')}".strip())
+        ok, err = _post_webhook(webhook, {"content": "\n\n".join(lines)[:2000]})
+        if not ok:
+            print(f"Discord webhook odrzucił też wiadomość tekstową: {err}", file=sys.stderr)
 
 
 def offer_embed(phrase, offer, kind, old_price=None):
