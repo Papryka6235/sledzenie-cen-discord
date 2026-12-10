@@ -1,1 +1,66 @@
-{}
+{
+  "słuchawki": {
+    "seen_ids": [
+      "mediamarkt-_sluchawki-apple-airpods-pro-3-bialy-1498049.html",
+      "mediamarkt-_sluchawki-bezprzewodowe-jbl-tune-520-bt-czarny-1473605.html",
+      "mediamarkt-_sluchawki-bezprzewodowe-jbl-tune-530bt-czarny-1502020.html",
+      "mediamarkt-_sluchawki-bezprzewodowe-jbl-tune-780nc-czarny-1502031.html",
+      "mediamarkt-_sluchawki-bezprzewodowe-nothing-ear-czarny-przezroczysty-144514584.html",
+      "mediamarkt-_sluchawki-bezprzewodowe-nothing-ear-przezroczysty-bialy-144185246.html",
+      "mediamarkt-_sluchawki-bezprzewodowe-tws-apple-airpods-5-z-bezprzewodowym-etui-ladujacym-mkft4zma-bialy-1507403.html",
+      "mediamarkt-_sluchawki-bezprzewodowe-tws-xiaomi-redmi-buds-6-play-czarny-1490992.html",
+      "mediamarkt-_sluchawki-samsung-galaxy-buds3-fe-czarny-1497263.html",
+      "mediamarkt-_sluchawki-sennheiser-hd-25-czarny-171870345.html",
+      "mediamarkt-_sluchawki-sony-wh-1000xm6-czarny-1493411.html",
+      "mediamarkt-_sluchawki-steelseries-arctis-nova-3-wireless-czarny-1503634.html"
+    ],
+    "prices": {
+      "mediamarkt-_sluchawki-bezprzewodowe-tws-xiaomi-redmi-buds-6-play-czarny-1490992.html": 45.99,
+      "mediamarkt-_sluchawki-bezprzewodowe-jbl-tune-530bt-czarny-1502020.html": 139.0,
+      "mediamarkt-_sluchawki-bezprzewodowe-jbl-tune-520-bt-czarny-1473605.html": 139.0,
+      "mediamarkt-_sluchawki-steelseries-arctis-nova-3-wireless-czarny-1503634.html": 299.0,
+      "mediamarkt-_sluchawki-bezprzewodowe-jbl-tune-780nc-czarny-1502031.html": 299.99,
+      "mediamarkt-_sluchawki-samsung-galaxy-buds3-fe-czarny-1497263.html": 349.99,
+      "mediamarkt-_sluchawki-bezprzewodowe-nothing-ear-przezroczysty-bialy-144185246.html": 499.0,
+      "mediamarkt-_sluchawki-bezprzewodowe-nothing-ear-czarny-przezroczysty-144514584.html": 499.0,
+      "mediamarkt-_sluchawki-sennheiser-hd-25-czarny-171870345.html": 587.0,
+      "mediamarkt-_sluchawki-bezprzewodowe-tws-apple-airpods-5-z-bezprzewodowym-etui-ladujacym-mkft4zma-bialy-1507403.html": 649.0,
+      "mediamarkt-_sluchawki-apple-airpods-pro-3-bialy-1498049.html": 959.0,
+      "mediamarkt-_sluchawki-sony-wh-1000xm6-czarny-1493411.html": 1379.0
+    },
+    "last_min_price": 45.99,
+    "last_check": "2026-12-10T16:21:44+00:00",
+    "offers_found": 12
+  },
+  "smartfon": {
+    "seen_ids": [
+      "mediamarkt-_smartfon-apple-iphone-15-pro-128gb-tytan-czarny-odnowiony-1506239.html",
+      "mediamarkt-_smartfon-apple-iphone-16-pro-max-256-gb-tytan-pustynny-odnowiony-1506247.html",
+      "mediamarkt-_smartfon-motorola-edge-70-fusion-5g-12-gb-256-gb-pantone-silhouette-sluchawki-moto-buds-2-1508681.html",
+      "mediamarkt-_smartfon-motorola-moto-g06-power-464-oliwkowy-1498872.html",
+      "mediamarkt-_smartfon-motorola-moto-g77-5g-12-gb-256-gb-ciemnobrazowy-1503940.html",
+      "mediamarkt-_smartfon-samsung-galaxy-a17-4g-lte-4-gb128-gb-czarny-1497178.html",
+      "mediamarkt-_smartfon-samsung-galaxy-a57-5g-8-gb-128-gb-szary-1503234.html",
+      "mediamarkt-_smartfon-samsung-galaxy-s26-5g-12-gb-256-gb-czarny-1502098.html",
+      "mediamarkt-_smartfon-xiaomi-18-pro-5g-12-gb-512-gb-czerwony-1508677.html",
+      "mediamarkt-_smartfon-xiaomi-redmi-note-17-6256-gb-czarny-1507257.html",
+      "mediamarkt-_smartphones-google-pixel-8-2g-gsm-3g-umts-4g-lte-5g-8-gb128-gb-czarny-132864479.html"
+    ],
+    "prices": {
+      "mediamarkt-_smartfon-motorola-moto-g06-power-464-oliwkowy-1498872.html": 499.0,
+      "mediamarkt-_smartfon-samsung-galaxy-a17-4g-lte-4-gb128-gb-czarny-1497178.html": 799.0,
+      "mediamarkt-_smartfon-xiaomi-redmi-note-17-6256-gb-czarny-1507257.html": 1099.0,
+      "mediamarkt-_smartphones-google-pixel-8-2g-gsm-3g-umts-4g-lte-5g-8-gb128-gb-czarny-132864479.html": 1192.09,
+      "mediamarkt-_smartfon-motorola-moto-g77-5g-12-gb-256-gb-ciemnobrazowy-1503940.html": 1299.0,
+      "mediamarkt-_smartfon-motorola-edge-70-fusion-5g-12-gb-256-gb-pantone-silhouette-sluchawki-moto-buds-2-1508681.html": 1799.0,
+      "mediamarkt-_smartfon-samsung-galaxy-a57-5g-8-gb-128-gb-szary-1503234.html": 1799.0,
+      "mediamarkt-_smartfon-apple-iphone-15-pro-128gb-tytan-czarny-odnowiony-1506239.html": 3399.0,
+      "mediamarkt-_smartfon-samsung-galaxy-s26-5g-12-gb-256-gb-czarny-1502098.html": 4199.0,
+      "mediamarkt-_smartfon-apple-iphone-16-pro-max-256-gb-tytan-pustynny-odnowiony-1506247.html": 4599.0,
+      "mediamarkt-_smartfon-xiaomi-18-pro-5g-12-gb-512-gb-czerwony-1508677.html": 6799.0
+    },
+    "last_min_price": 499.0,
+    "last_check": "2026-12-10T16:21:49+00:00",
+    "offers_found": 11
+  }
+}
