@@ -13,6 +13,7 @@
       "mediamarkt-_sluchawki-bezprzewodowe-nothing-ear-czarny-przezroczysty-144514584.html",
       "mediamarkt-_sluchawki-bezprzewodowe-nothing-ear-przezroczysty-bialy-144185246.html",
       "mediamarkt-_sluchawki-bezprzewodowe-sony-wh-ch735n-bt-anc-ai-eq-10-czarny-1506627.html",
+      "mediamarkt-_sluchawki-bezprzewodowe-tws-apple-airpods-5-bialy-mkfw4zma-1507404.html",
       "mediamarkt-_sluchawki-bezprzewodowe-tws-apple-airpods-5-z-bezprzewodowym-etui-ladujacym-mkft4zma-bialy-1507403.html",
       "mediamarkt-_sluchawki-bezprzewodowe-tws-xiaomi-redmi-buds-6-play-czarny-1490992.html",
       "mediamarkt-_sluchawki-dokanalowe-sennheiser-ie-600-szary-145343535.html",
@@ -46,10 +47,11 @@
       "mediamarkt-_sluchawki-apple-earpods-usb-c-myqy3zma-1486555.html": 99.99,
       "mediamarkt-_sluchawki-bezprzewodowe-marshall-minor-iv-tws-czarny-1482374.html": 249.0,
       "mediamarkt-_sluchawki-bezprzewodowe-sony-wh-ch735n-bt-anc-ai-eq-10-czarny-1506627.html": 399.99,
-      "mediamarkt-_sluchawki-logitech-g-pro-x-71-1407553.html": 299.99
+      "mediamarkt-_sluchawki-logitech-g-pro-x-71-1407553.html": 299.99,
+      "mediamarkt-_sluchawki-bezprzewodowe-tws-apple-airpods-5-bialy-mkfw4zma-1507404.html": 599.0
     },
     "last_min_price": 45.99,
-    "last_check": "2026-12-25T01:02:15+00:00",
+    "last_check": "2026-12-25T07:53:08+00:00",
     "offers_found": 12
   },
   "smartfon": {
@@ -75,6 +77,7 @@
       "mediamarkt-_smartfon-xiaomi-18-pro-5g-12-gb-512-gb-czerwony-1508677.html",
       "mediamarkt-_smartfon-xiaomi-redmi-a7-pro-4g-lte-4-gb-64-gb-czarny-1503463.html",
       "mediamarkt-_smartfon-xiaomi-redmi-note-17-6256-gb-czarny-1507257.html",
+      "mediamarkt-_smartfon-xiaomi-redmi-note-17-pro-5g-6256-gb-czarny-1507251.html",
       "mediamarkt-_smartphones-google-pixel-8-2g-gsm-3g-umts-4g-lte-5g-8-gb128-gb-czarny-132864479.html"
     ],
     "prices": {
@@ -99,10 +102,11 @@
       "mediamarkt-_smartfon-samsung-galaxy-s24-ultra-5g-12256gb-fioletowy-titanium-violet-odnowiony-1508473.html": 3099.0,
       "mediamarkt-_smartfon-motorola-moto-g67-5g-8-gb-128-gb-szary-1503936.html": 889.0,
       "mediamarkt-_smartfon-motorola-moto-g75-5g-8-gb-128-gb-szary-189567185.html": 969.0,
-      "mediamarkt-_smartfon-samsung-galaxy-a27-5g-6-gb-128-gb-czarny-1505296.html": 1149.0
+      "mediamarkt-_smartfon-samsung-galaxy-a27-5g-6-gb-128-gb-czarny-1505296.html": 1149.0,
+      "mediamarkt-_smartfon-xiaomi-redmi-note-17-pro-5g-6256-gb-czarny-1507251.html": 1499.0
     },
     "last_min_price": 549.0,
-    "last_check": "2026-12-25T01:02:19+00:00",
+    "last_check": "2026-12-25T07:53:13+00:00",
     "offers_found": 10
   }
 }
